@@ -36,6 +36,7 @@ for num in map.keys():
             max_idx = 2
         if map[least_group[max_idx]] > map[num]:
             least_group[max_idx] = num
+
 print("part1:")
 print(
     most_group[0],
